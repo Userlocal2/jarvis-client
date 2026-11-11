@@ -27,7 +27,7 @@
 ## C. Backend Agent
 
 ### Цель
-Сделать серверный слой между клиентом и Jarwis/OpenClaw.
+Сделать серверный слой между клиентом и Jarvis/Hermes.
 
 ### Задачи
 - auth integration

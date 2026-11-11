@@ -7,7 +7,7 @@
 - аутентифицирует пользователя
 - мапит пользователя и его права
 - работает с чатами/сессиями
-- проксирует/связывает запросы с Jarwis/OpenClaw backend
+- проксирует/связывает запросы с Jarvis/Hermes backend
 
 ## Внешний входной слой
 
@@ -24,16 +24,16 @@
 - user/group/role mapping
 - audit/event logging
 
-## Интеграция с Jarwis
+## Интеграция с Jarvis
 
 Нужно решить один из путей:
 
-1. Тонкий backend-bridge поверх OpenClaw sessions/tooling
-2. Кастомный API layer, который хранит UI-модель чатов и мапит её на OpenClaw sessions
+1. Тонкий backend-bridge поверх Hermes sessions/tooling
+2. Кастомный API layer, который хранит UI-модель чатов и мапит её на Hermes sessions
 
 Рекомендуемый путь на старте:
 - отдельный backend-bridge
-- без переписывания ядра OpenClaw
+- без переписывания ядра Hermes
 
 ## MVP API сущности
 

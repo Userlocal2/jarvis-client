@@ -1,6 +1,6 @@
 # Subagent Roles
 
-Набор ролей для проектной работы над Jarwis Client.
+Набор ролей для проектной работы над Jarvis Client.
 
 Состав:
 - `product-architect.md`

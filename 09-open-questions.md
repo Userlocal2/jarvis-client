@@ -6,9 +6,9 @@
 - are groups only for auth/policy or also for shared spaces?
 
 ## Backend
-- direct OpenClaw session mapping or intermediate conversation model?
+- direct Hermes session mapping or intermediate conversation model?
 - where to store chat metadata?
-- how much persistence should live outside OpenClaw?
+- how much persistence should live outside Hermes?
 
 ## Security
 - normal hardened TLS first or hybrid PQ TLS already in v1?
